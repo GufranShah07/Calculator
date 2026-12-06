@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A responsive calculator built with HTML5, CSS3 and vanilla JavaScript.">
+  <title>JavaScript Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <h1 class="title">Calculator</h1>
+
+    <form id="calculator" class="calculator" autocomplete="off" aria-label="Calculator">
+      <div class="screen">
+        <output id="expression" class="expression" aria-live="off"></output>
+        <input id="display" class="display" type="text" value="0" readonly
+               inputmode="none" aria-label="Current entry and result">
+      </div>
+      <p id="message" class="message" role="alert" aria-live="assertive"></p>
+
+      <div class="keys">
+        <button type="button" class="key key-fn"  data-action="all-clear" aria-label="All clear">AC</button>
+        <button type="button" class="key key-fn"  data-action="clear" aria-label="Clear entry">C</button>
+        <button type="button" class="key key-fn"  data-action="percent" aria-label="Percent">%</button>
+        <button type="button" class="key key-op"  data-action="operator" data-value="/" aria-label="Divide">&divide;</button>
+
+        <button type="button" class="key" data-action="digit" data-value="7">7</button>
+        <button type="button" class="key" data-action="digit" data-value="8">8</button>
+        <button type="button" class="key" data-action="digit" data-value="9">9</button>
+        <button type="button" class="key key-op" data-action="operator" data-value="*" aria-label="Multiply">&times;</button>
+
+        <button type="button" class="key" data-action="digit" data-value="4">4</button>
+        <button type="button" class="key" data-action="digit" data-value="5">5</button>
+        <button type="button" class="key" data-action="digit" data-value="6">6</button>
+        <button type="button" class="key key-op" data-action="operator" data-value="-" aria-label="Subtract">&minus;</button>
+
+        <button type="button" class="key" data-action="digit" data-value="1">1</button>
+        <button type="button" class="key" data-action="digit" data-value="2">2</button>
+        <button type="button" class="key" data-action="digit" data-value="3">3</button>
+        <button type="button" class="key key-op" data-action="operator" data-value="+" aria-label="Add">+</button>
+
+        <button type="button" class="key key-fn" data-action="backspace" aria-label="Backspace">&#9003;</button>
+        <button type="button" class="key" data-action="digit" data-value="0">0</button>
+        <button type="button" class="key" data-action="decimal" aria-label="Decimal point">.</button>
+        <button type="button" class="key key-eq" data-action="equals" aria-label="Equals">=</button>
+      </div>
+    </form>
+
+    <p class="hint">Keyboard: digits, <kbd>.</kbd> <kbd>+</kbd> <kbd>-</kbd> <kbd>*</kbd> <kbd>/</kbd> <kbd>%</kbd>,
+      <kbd>Enter</kbd> equals, <kbd>Backspace</kbd>, <kbd>C</kbd> clear, <kbd>Esc</kbd> all clear.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
