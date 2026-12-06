@@ -19,22 +19,3 @@ A responsive calculator built with HTML5, CSS3 and vanilla JavaScript (no librar
 | `index.html` | Calculator form, buttons, read-only display, message area |
 | `style.css` | Layout, theme, responsive rules |
 | `script.js` | State, actions, validation, DOM rendering, event listeners |
-
-## Run locally
-
-Open `index.html` in any browser, or serve the folder: `npx serve .`
-
-## Deploy on GitHub Pages
-
-1. Create a GitHub repository (for example `javascript-calculator`) and push these files to the `main` branch:
-   ```bash
-   git init
-   git add .
-   git commit -m "JavaScript calculator"
-   git branch -M main
-   git remote add origin https://github.com/<your-username>/javascript-calculator.git
-   git push -u origin main
-   ```
-2. In the repository open **Settings > Pages**.
-3. Under **Build and deployment**, set Source to **Deploy from a branch**, pick `main` and `/ (root)`, then Save.
-4. After a minute the site is live at `https://<your-username>.github.io/javascript-calculator/`.
